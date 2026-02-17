@@ -1,0 +1,28 @@
+{
+  "name": "undoom",
+  "version": "1.0.0",
+  "description": "🚀 Undoom — The Anti-Procrastination &amp; Life Momentum Platform. Break the guilt-avoidance loop, build momentum, and take control of your life. Built with MERN + AI.",
+  "main": "index.js",
+  "scripts": {
+    "client": "npm run dev --prefix client",
+    "server": "npm run dev --prefix server",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "install:all": "npm install && npm install --prefix client && npm install --prefix server",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shaantshor/undoom.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/shaantshor/undoom/issues"
+  },
+  "homepage": "https://github.com/shaantshor/undoom#readme",
+  "dependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
